@@ -1,0 +1,16 @@
+// Hello World in Propane - A King of the Hill themed programming language
+// This program demonstrates basic variable assignment and string operations
+
+var message = "I tell you what, this propane language is dang good!";
+var count = 42;
+var is_propane_good = yep;
+
+// Print our message
+message;
+
+// Do some math
+var result = count + 8;
+result;
+
+// Show boolean values
+is_propane_good; 

@@ -1,0 +1,26 @@
+// Functions in Propane
+// Using "thatboy" for function definition and "propane" for return
+
+thatboy greet(name) {
+    "Howdy, " + name + "! I tell you what, propane is the way to go!";
+}
+
+thatboy calculate_propane_needed(grill_size) {
+    var propane_needed = grill_size * 2.5;
+    propane propane_needed;
+}
+
+thatboy check_propane_level(current_level) {
+    dangit (current_level > 75) {
+        propane "Yep, plenty of propane!";
+    } well dangit (current_level > 25) {
+        propane "Well, we've got enough for now.";
+    } well {
+        propane "Dangit Bobby, we need more propane!";
+    }
+}
+
+// Call our functions
+greet("Bobby");
+var needed = calculate_propane_needed(20);
+check_propane_level(60); 

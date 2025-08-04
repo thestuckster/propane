@@ -1,0 +1,20 @@
+// Loops in Propane
+// Using "boy" for while loops
+
+var count = 1;
+var max_count = 5;
+
+boy (count <= max_count) {
+    "Count: " + count;
+    count = count + 1;
+}
+
+// Countdown example
+var propane_tanks = 3;
+
+boy (propane_tanks > 0) {
+    "Propane tank " + propane_tanks + " is ready for delivery!";
+    propane_tanks = propane_tanks - 1;
+}
+
+"All propane tanks delivered!"; 

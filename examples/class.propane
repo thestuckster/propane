@@ -1,0 +1,28 @@
+// Classes in Propane
+// Using "strickland" for class definition
+
+strickland PropaneGrill {
+    thatboy initialize(brand, size) {
+        "Initializing " + brand + " grill with size " + size;
+    }
+    
+    thatboy start_grill() {
+        "Starting the propane grill - I tell you what, nothing beats propane!";
+    }
+    
+    thatboy check_temperature() {
+        var temp = 350;
+        "Grill temperature: " + temp + " degrees";
+    }
+    
+    thatboy propane propane_get_level() {
+        var level = 85;
+        propane level;
+    }
+}
+
+// Create a new grill instance
+var my_grill = new PropaneGrill();
+my_grill.initialize("Strickland Propane", "Large");
+my_grill.start_grill();
+my_grill.check_temperature(); 

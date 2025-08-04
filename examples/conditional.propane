@@ -1,0 +1,25 @@
+// Conditional statements in Propane
+// Using "dangit" for if and "well" for else
+
+var temperature = 85;
+var is_hot = temperature > 80;
+
+dangit (is_hot) {
+    "Boy, it's hotter than a propane grill in July!";
+} well {
+    "Well, at least it's not too hot for grilling.";
+}
+
+// Nested conditionals
+var propane_level = 75;
+var is_low = propane_level < 50;
+
+dangit (is_low) {
+    "Dangit Bobby, we're running low on propane!";
+} well {
+    dangit (propane_level > 90) {
+        "Yep, we've got plenty of propane for the cookout!";
+    } well {
+        "We've got enough propane for now.";
+    }
+} 
